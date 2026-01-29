@@ -35,8 +35,10 @@
             }
         }
     </script>
+    <!-- Alpine.js -->
+    <script src="//unpkg.com/alpinejs" defer></script>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-gray-50 text-gray-800" x-data="{ sidebarOpen: window.innerWidth >= 768 }" @resize.window="sidebarOpen = window.innerWidth >= 768">
 
     <div class="flex h-screen overflow-hidden">
         <!-- Sidebar -->
